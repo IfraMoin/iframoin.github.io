@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Ifra Moin — Data Scientist and Applied AI Engineer. Experience, independent projects, research and technical writing.">
+  <meta name="theme-color" content="#0d1117">
+  <title>Ifra Moin | Data Science &amp; Applied AI</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="config.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" id="top">
+  <div class="nav-inner wrap">
+    <a class="brand" href="#top">ifra<span>.</span>moin</a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#work">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#research">Research</a>
+      <a href="#about">About</a>
+      <a href="#writing">Writing</a>
+    </nav>
+    <a class="button button-small cv-download" href="assets/Ifra-Moin-CV.pdf" download="Ifra-Moin-CV.pdf">Download CV <span aria-hidden="true">↓</span></a>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <section class="hero" aria-labelledby="intro-title">
+    <div class="hero-copy">
+      <p class="greeting">Hi, I'm</p>
+      <h1 id="intro-title">Ifra Moin<span>.</span></h1>
+      <p class="hero-role">Data Scientist &amp; Applied AI Engineer</p>
+      <p class="intro">I build AI systems, machine learning solutions and automated data workflows. My work spans retrieval-augmented generation, multimodal AI and business automation, with a particular interest in evaluating model reliability.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
+        <a class="button cv-view" href="assets/Ifra-Moin-CV.pdf" target="_blank" rel="noopener">View CV <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <aside class="hero-profile" aria-label="Profile and contact">
+      <p class="status-line"><span class="status-dot" aria-hidden="true"></span> Open to opportunities</p>
+      <dl class="profile-facts">
+        <div><dt>Current role</dt><dd>Data Scientist at Gabit</dd></div>
+        <div><dt>Education</dt><dd>MSc Data Science<br>University of Manchester</dd></div>
+        <div><dt>Location</dt><dd>Gurugram, India</dd></div>
+      </dl>
+      <div class="social-links">
+        <a href="https://github.com/IfraMoin" data-social="github" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/ifra-moin-61b118210/" data-social="linkedin" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="mailto:ifra.moin18@gmail.com" data-social="email">Email ↗</a>
+      </div>
+    </aside>
+  </section>
+
+  <section id="projects" class="section selected-work">
+    <div class="section-head"><h2>Selected projects</h2><span>Independent engineering &amp; MSc research</span></div>
+    <div class="feature-grid">
+      <article class="feature-card">
+        <a class="feature-visual analytics-visual" href="#datapilot" aria-label="View DataPilot project details">
+          <div class="window-top"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>DataPilot / analysis</span><span>CSV</span></div>
+          <div class="chart-preview">
+            <div class="chart-head"><div><h3>Revenue by region</h3><p>10 fictional orders</p></div><span class="chart-tag">Computed</span></div>
+            <div id="feature-chart" class="bar-chart" aria-label="Computed revenue by region"></div>
+            <noscript><p>North 580 · West 300 · South 200 · Missing region 70</p></noscript>
+          </div>
+        </a>
+        <div class="feature-body"><div class="feature-title"><h3>DataPilot</h3><span class="project-status">Prototype</span></div><p>Local, tool-augmented analytics with validated queries and numerical verification.</p><p class="stack">Python · DuckDB · Ollama · Pydantic</p><div class="project-links"><a href="#datapilot" class="text-link">Project details ↗</a><a href="#demo" class="text-link">Try demo ↓</a><a class="text-link" data-repo="datapilot" hidden>Source code ↗</a></div></div>
+      </article>
+      <article class="feature-card">
+        <a href="#research" class="feature-visual research-visual" aria-label="View dissertation research and figures">
+          <div class="window-top"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Research / empirical results</span><span>Fig. 5.2</span></div>
+          <div class="research-image"><img src="assets/neural-bias-variance.png" alt="Original dissertation plots of expected risk, bias and variance against neural network width. Risk and bias fall; variance peaks at a small width before declining."></div>
+          <p class="figure-mini-caption">California Housing · Single-hidden-layer neural network</p>
+        </a>
+        <div class="feature-body"><div class="feature-title"><h3>Bias and Variance in Machine Learning</h3></div><p>Empirical investigation of generalisation, regularisation and neural network complexity.</p><p class="stack">MSc dissertation · Statistical learning · Deep learning</p><div class="project-links"><a class="text-link" href="#research">Research &amp; figures ↗</a><a class="text-link" data-repo="biasVariance" hidden>Source code ↗</a></div></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="work" class="section">
+    <div class="section-head"><h2>Experience</h2><span>Selected professional contributions</span></div>
+    <div class="timeline">
+      <div class="timeline-entry">
+        <div class="timeline-date"><time datetime="2025-01">Jan 2025</time> — Present</div>
+        <div class="timeline-content">
+          <header class="role-heading"><h3>Data Scientist, AI &amp; Automation</h3><p>Gabit <span>·</span> Gurugram, India</p></header>
+          <div class="contributions">
+            <article class="work-item">
+              <figure class="system-visual rag-visual" aria-label="High-level retrieval-augmented generation workflow">
+  <div class="diagram-heading"><span>Retrieval &amp; grounding</span><span>Architecture</span></div>
+  <div class="diagram-flow"><div class="diagram-node input-node">User query</div><div class="diagram-arrow">↓</div><div class="diagram-pair"><div class="diagram-node">BM25<small>Lexical</small></div><div class="diagram-node">FAISS<small>Semantic</small></div></div><div class="diagram-arrow">↓</div><div class="diagram-node">Rerank evidence</div><div class="diagram-arrow">↓</div><div class="diagram-node output-node">LLM + validation</div></div>
+</figure>
+              <div class="work-card-body"><h4>Production RAG &amp; Conversational AI</h4>
+              <p>Designed and deployed an LLM-powered assistant grounded in user context and approved knowledge sources. Implemented hybrid retrieval, reranking, response validation and safe fallbacks.</p>
+              <p class="stack">Python · BM25 · FAISS · FastAPI · Docker</p>
+              <details><summary>Technical case study</summary><dl class="case-details"><dt>Challenge</dt><dd>Retrieve relevant evidence and avoid unsupported responses in a production assistant.</dd><dt>Approach</dt><dd>Combine lexical and semantic retrieval, rerank candidates, then validate generated responses and use fallbacks when evidence is insufficient.</dd><dt>My contribution</dt><dd>Retrieval and response-validation workflows, containerised FastAPI deployment and CI/CD integration.</dd></dl></details>
+            </div></article>
+            <article class="work-item">
+              <figure class="system-visual health-visual" aria-label="High-level multimodal health assistant workflow">
+  <div class="diagram-heading"><span>Multimodal reasoning</span><span>Architecture</span></div>
+  <div class="diagram-flow"><div class="diagram-pair three"><div class="diagram-node">Reports</div><div class="diagram-node">Lab data</div><div class="diagram-node">Context</div></div><div class="diagram-arrow">↓</div><div class="diagram-node">Structured extraction</div><div class="diagram-arrow">↓</div><div class="diagram-node">Cross-source reasoning</div><div class="diagram-arrow">↓</div><div class="diagram-node output-node">Insights &amp; follow-ups</div></div>
+</figure>
+              <div class="work-card-body"><h4>Multimodal AI Health Assistant</h4>
+              <p>Developed a personalised AI health assistant that integrates medical reports, longitudinal blood test results, wearable summaries and user context to identify health trends, connect observations across data sources and generate personalised insights and contextual follow-up questions.</p>
+              <p class="stack">Multimodal LLMs · Document AI · Multi-model integration · Longitudinal analysis</p>
+              <details><summary>Technical case study</summary><dl class="case-details"><dt>Challenge</dt><dd>Move beyond isolated report summaries by combining heterogeneous health data into a coherent, longitudinal understanding of an individual.</dd><dt>Approach</dt><dd>Use specialised language models to extract structured observations from reports, consolidate information across data sources and reason over changes in health markers with explicit evidence and uncertainty constraints.</dd><dt>My contribution</dt><dd>Designed and implemented the multi-model workflow, document extraction, cross-report reasoning, personalised insight generation and targeted follow-up questions, with safeguards against unsupported clinical conclusions.</dd></dl></details>
+            </div></article>
+            <article class="work-item">
+              <figure class="system-visual automation-visual" aria-label="High-level business automation workflow">
+  <div class="diagram-heading"><span>Decision automation</span><span>Architecture</span></div>
+  <div class="diagram-flow"><div class="diagram-pair three"><div class="diagram-node">Meta</div><div class="diagram-node">Google</div><div class="diagram-node">Amazon</div></div><div class="diagram-arrow">↓</div><div class="diagram-node">Ingest performance data</div><div class="diagram-arrow">↓</div><div class="diagram-node">Rules engine</div><div class="diagram-arrow">↓</div><div class="diagram-pair"><div class="diagram-node output-node">Actions</div><div class="diagram-node output-node">Reporting</div></div></div>
+</figure>
+              <div class="work-card-body"><h4>Intelligent Business Automation</h4>
+              <p>Developed API-driven campaign optimisation, performance monitoring and reporting workflows across advertising and e-commerce platforms.</p>
+              <p class="stack">Python · SQL · REST APIs · AWS · ETL</p>
+              <details><summary>Technical case study</summary><dl class="case-details"><dt>Challenge</dt><dd>Reduce reliance on repeated manual reviews of campaign and marketplace performance.</dd><dt>Approach</dt><dd>Ingest platform metrics, apply explicit performance criteria, schedule budget and campaign actions, and consolidate reporting outputs.</dd><dt>My contribution</dt><dd>API integration, automated decision rules, scheduling, data ingestion and reporting workflows.</dd></dl></details>
+            </div></article>
+          </div>
+        </div>
+      </div>
+      <div class="timeline-entry">
+        <div class="timeline-date"><time datetime="2024-01">Jan 2024</time> — <time datetime="2024-06">Jun 2024</time></div>
+        <div class="timeline-content">
+          <header class="role-heading"><h3>Data Scientist Intern</h3><p>International Whaling Commission</p></header>
+          <p>Built SQL data-quality workflows for ship-strike records, created an interactive Tableau dashboard and developed an NLP-assisted news monitoring process.</p>
+          <p class="stack">SQL · Python · NLP · Tableau · APIs</p>
+        </div>
+      </div>
+    </div>
+    <p class="section-note">Architecture diagrams summarise high-level workflows, not actual product screenshots. Proprietary code, confidential data and unapproved performance metrics are not included.</p>
+  </section>
+
+  <section id="datapilot" class="section">
+    <div class="section-head"><h2>DataPilot — interactive project</h2></div>
+    <article class="project">
+      <div class="project-overview">
+        <div>
+          <div class="project-heading"><h3>Verification-oriented analytical assistant</h3><span class="project-status">Prototype</span></div>
+          <p>Turns natural-language questions about CSV data into typed computation plans. DuckDB runs the calculation and an independent Python/Pandas implementation checks the numerical result.</p>
+          <p class="stack">Python · Ollama · DuckDB · Pydantic · pytest</p>
+          <div class="project-links"><a href="#demo" class="text-link">Try the interactive demo ↓</a><a class="text-link" data-repo="datapilot" hidden>Source code ↗</a></div>
+        </div>
+        <div class="project-guidance">
+          <h4>How it works</h4>
+          <ol class="workflow">
+            <li><span>Input &amp; profile</span><small>CSV and question</small></li>
+            <li><span>Plan &amp; validate</span><small>Ollama tool call · typed schema</small></li>
+            <li><span>Execute &amp; verify</span><small>DuckDB · independent recomputation</small></li>
+            <li><span>Report or abstain</span><small>Auditable result</small></li>
+          </ol>
+        </div>
+      </div>
+      <details class="project-details"><summary>Method, tests and limitations</summary><dl class="case-details"><dt>Problem</dt><dd>Language models can produce convincing but incorrect calculations. A typed tool registry constrains operations, while deterministic engines do the arithmetic.</dd><dt>Implementation</dt><dd>CSV profiling → Ollama tool call → schema validation → parameterised DuckDB query → independent Pandas/Python recomputation → audit report.</dd><dt>Evidence</dt><dd>45 automated tests passed in the original development environment, including real SQL execution and mocked model responses. Live local-model evaluation is pending.</dd><dt>Limitations</dt><dd>Numerical agreement does not establish correct analytical intent. Evaluation must also measure tool selection, query correctness and abstention. The browser demonstration is not connected to a live model.</dd></dl></details>
+      <div id="demo" class="demo-shell">
+        <div class="demo-toolbar"><h4>Interactive demonstration</h4><span>Local browser · synthetic data</span></div>
+        <div class="demo-grid">
+          <div class="demo-controls">
+            <label for="question">Choose an analytical question</label>
+            <select id="question">
+              <option value="region">Total revenue by region</option>
+              <option value="web">Average Web revenue</option>
+              <option value="missing">Count missing revenue values</option>
+              <option value="max">Maximum revenue</option>
+              <option value="unsupported">Predict next month's revenue</option>
+            </select>
+            <button class="button primary" id="run-query" type="button">Run analysis <span aria-hidden="true">→</span></button>
+            <p class="demo-note">This is a browser-side simulation using 10 fictional orders. It computes results in JavaScript; the Python implementation uses DuckDB and independent verification. No live LLM runs here.</p>
+            <details><summary>View the fixture data</summary><div id="fixture" class="fixture-scroll"></div></details>
+            <noscript><p>Enable JavaScript to try the demonstration.</p></noscript>
+          </div>
+          <div class="demo-result" aria-live="polite">
+            <div class="result-top"><span class="result-label">Computed result</span><span id="demo-status" class="demo-state">Ready</span></div>
+            <div id="result-chart" class="result-chart" aria-label="Visual result"></div>
+            <details class="result-details"><summary>View structured plan and result table</summary>
+              <pre id="plan"></pre>
+              <div id="output"></div>
+            </details>
+            <p id="demo-verification" class="verification"></p>
+          </div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section id="skills" class="section" aria-labelledby="skills-title">
+    <div class="section-head"><h2 id="skills-title">Technical skills</h2></div>
+    <div class="skill-grid">
+      <article class="skill-group">
+        <h3>Applied AI &amp; LLM Engineering</h3>
+        <ul class="skill-tags" aria-label="Applied AI &amp; LLM Engineering">
+          <li>RAG</li>
+          <li>LangChain</li>
+          <li>Hybrid retrieval</li>
+          <li>BM25</li>
+          <li>Embeddings</li>
+          <li>FAISS</li>
+          <li>Reranking</li>
+          <li>Multimodal LLMs</li>
+          <li>Tool calling</li>
+          <li>Ollama</li>
+          <li>Response validation</li>
+          <li>PII redaction</li>
+        </ul>
+      </article>
+      <article class="skill-group">
+        <h3>Machine Learning &amp; NLP</h3>
+        <ul class="skill-tags" aria-label="Machine Learning &amp; NLP">
+          <li>scikit-learn</li>
+          <li>TensorFlow</li>
+          <li>Keras</li>
+          <li>XGBoost</li>
+          <li>Random Forest</li>
+          <li>BERT</li>
+          <li>Regression</li>
+          <li>Ensemble learning</li>
+          <li>Deep learning</li>
+          <li>Information extraction</li>
+          <li>Model evaluation</li>
+        </ul>
+      </article>
+      <article class="skill-group">
+        <h3>Programming &amp; Data Analysis</h3>
+        <ul class="skill-tags" aria-label="Programming &amp; Data Analysis">
+          <li>Python</li>
+          <li>SQL</li>
+          <li>pandas</li>
+          <li>NumPy</li>
+          <li>C++</li>
+          <li>Java</li>
+          <li>Feature engineering</li>
+          <li>Data profiling</li>
+          <li>Data cleaning &amp; validation</li>
+          <li>Statistical analysis</li>
+        </ul>
+      </article>
+      <article class="skill-group">
+        <h3>Backend &amp; Data Engineering</h3>
+        <ul class="skill-tags" aria-label="Backend &amp; Data Engineering">
+          <li>FastAPI</li>
+          <li>REST APIs</li>
+          <li>ETL pipelines</li>
+          <li>DuckDB</li>
+          <li>Relational databases</li>
+          <li>NoSQL databases</li>
+          <li>API integration</li>
+          <li>Data-quality checks</li>
+        </ul>
+      </article>
+      <article class="skill-group">
+        <h3>Cloud, Deployment &amp; Automation</h3>
+        <ul class="skill-tags" aria-label="Cloud, Deployment &amp; Automation">
+          <li>Docker</li>
+          <li>CI/CD</li>
+          <li>AWS</li>
+          <li>GCP</li>
+          <li>S3 / SQS</li>
+          <li>Git &amp; GitHub</li>
+          <li>pytest</li>
+          <li>Scheduled workflows</li>
+          <li>Automated reporting</li>
+        </ul>
+      </article>
+      <article class="skill-group">
+        <h3>Research &amp; Visualisation</h3>
+        <ul class="skill-tags" aria-label="Research &amp; Visualisation">
+          <li>Experiment design</li>
+          <li>Bias–variance analysis</li>
+          <li>Bootstrap resampling</li>
+          <li>Forecasting</li>
+          <li>Tableau</li>
+          <li>Matplotlib</li>
+          <li>Jupyter</li>
+          <li>Interactive dashboards</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="research" class="section">
+    <div class="section-head"><h2>Research</h2></div>
+    <article class="research">
+      <div class="research-overview">
+        <p class="metadata">MSc dissertation · University of Manchester · 2024</p>
+        <h3>Beyond the Bias–Variance Trade-off</h3>
+        <p class="project-lead">Investigating machine learning generalisation</p>
+        <p>Investigated how model complexity, regularisation and ensemble learning affect generalisation, including double descent in overparameterised neural networks.</p>
+        <p class="stack">Statistical learning · Bootstrap resampling · Ensemble learning · Deep learning</p>
+        <a class="text-link" data-repo="biasVariance" hidden>Source code ↗</a>
+      </div>
+      <div class="research-method">
+        <h4>Methodology</h4>
+        <dl class="case-details"><dt>Research question</dt><dd>How do approximation, estimation, model averaging and regularisation influence prediction error?</dd><dt>Experiments</dt><dd>Derived and empirically evaluated the squared-loss bias–variance decomposition across linear, ensemble and neural models using bootstrap resampling.</dd><dt>Comparisons</dt><dd>Bagging, boosting and ridge regression on synthetic and diabetes datasets; double descent and the approximation–estimation decomposition.</dd></dl>
+      </div>
+    </article>
+    <div class="research-gallery">
+      <figure class="research-figure">
+        <div class="figure-heading"><div><h4>Ridge regression: the effect of regularisation</h4><p>Synthetic dataset · 1,000 samples, 10 features</p></div><a class="text-link figure-link" href="assets/ridge-bias-variance.png" target="_blank" rel="noopener" data-figure="ridge-bias-variance.png">Full figure ↗</a></div>
+        <img src="assets/ridge-bias-variance.png" alt="Three measured curves for ridge regression: expected risk is U-shaped, bias increases with regularisation strength lambda, and variance decreases." loading="lazy">
+        <figcaption>The expected risk reaches a minimum before increasing as regularisation becomes stronger; the variance falls while bias rises. Original dissertation, Figure 3.3.</figcaption>
+      </figure>
+      <figure class="research-figure">
+        <div class="figure-heading"><div><h4>Neural networks: how width affects generalisation</h4><p>California Housing · ReLU · Adam · width 1–512</p></div><a class="text-link figure-link" href="assets/neural-bias-variance.png" target="_blank" rel="noopener" data-figure="neural-bias-variance.png">Full figure ↗</a></div>
+        <img src="assets/neural-bias-variance.png" alt="Three measured curves against DNN width: expected risk and bias decrease, while variance peaks at low width and then falls." loading="lazy">
+        <figcaption>In this configuration, risk and bias decrease with network width, while variance has a peak before decreasing. This experiment does not show a double-descent risk curve. Original dissertation, Figure 5.2.</figcaption>
+      </figure>
+      <p class="section-note">Source: original empirical figures from <em>Bias and Variance in Machine Learning</em>, MSc research report, University of Manchester. These experiments have not been re-run for this website. <a href="assets/research-copyright-notice.pdf" data-figure="research-copyright-notice.pdf" target="_blank" rel="noopener" class="text-link">Copyright notice ↗</a></p>
+    </div>
+    <p class="research-interests">Research interests: statistical learning, robust inference, model evaluation and trustworthy tool-augmented AI.</p>
+  </section>
+
+  <section id="about" class="section">
+    <div class="section-head"><h2>About</h2></div>
+    <p class="about-intro">I studied physical science and computer science at Miranda House before specialising in data science at the University of Manchester. I enjoy working across the boundaries of statistics, machine learning and software engineering.</p>
+    <div class="about-grid">
+      <div>
+        <h3>Education</h3>
+        <div class="education"><p class="metadata">2023 — 2024</p><h4>MSc Data Science <span class="muted">(Merit)</span></h4><p>University of Manchester, UK</p></div>
+        <div class="education"><p class="metadata">2020 — 2023</p><h4>BSc Physical Science with Computer Science</h4><p>Miranda House, University of Delhi</p><p class="muted">First Class Honours</p></div>
+      </div>
+      <div>
+        <h3>Honours &amp; awards</h3>
+        <ul class="award-list"><li>Global Futures Award <span>— University of Manchester</span></li><li>Founder's Day Award for Academic Excellence <span>— Miranda House</span></li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="writing" class="section">
+    <div class="section-head"><h2>Technical writing</h2></div>
+    <article class="writing-entry">
+      <p class="metadata">DataPilot · Design note</p>
+      <h3>Why numerical verification is not the same as analytical correctness</h3>
+      <p>Two execution engines can agree perfectly on a result even when a query answers the wrong question.</p>
+      <details><summary>Read the note</summary>
+        <div class="note-content"><p>DataPilot separates the model's responsibility for interpretation from the application's responsibility for calculation. A validated plan is compiled into parameterised SQL and independently executed using Pandas/Python. When results disagree, the numeric output is withheld.</p><p>Agreement checks computational consistency, not whether the plan reflects the user's intent. For example, total revenue and average revenue per order are both valid computations, but answer different questions. An evaluation benchmark must therefore compare generated plans and results against independently specified tasks.</p><p>Unsupported questions should produce an explicit abstention rather than a plausible answer. The browser demonstration illustrates this for forecasting, which is not supported by the aggregate-only prototype.</p></div>
+      </details>
+    </article>
+  </section>
+
+  <section id="cv" class="section cv-section">
+    <div class="section-head"><h2>Curriculum vitae</h2></div>
+    <div class="cv-card">
+      <div class="cv-summary">
+        <p class="metadata">PDF · 2 pages</p><h3>Ifra Moin</h3><p>Data Scientist · Applied AI &amp; Machine Learning</p>
+        <p>Professional experience, education, research and technical skills in one document.</p>
+        <div class="hero-actions"><a class="button primary cv-download" id="cv-download" href="assets/Ifra-Moin-CV.pdf" download="Ifra-Moin-CV.pdf">Download CV ↓</a><a class="button cv-view" id="resume-link" href="assets/Ifra-Moin-CV.pdf" target="_blank" rel="noopener">Open PDF ↗</a></div>
+      </div>
+      <a class="cv-preview-link cv-view" href="assets/Ifra-Moin-CV.pdf" target="_blank" rel="noopener" aria-label="Open full two-page CV PDF"><img src="assets/cv-preview.png" alt="Preview of page one of Ifra Moin's CV" loading="lazy"><span>View full CV ↗</span></a>
+    </div>
+  </section>
+  <section id="contact" class="contact section">
+    <div><h2>Get in touch</h2><p>Open to data science, machine learning, applied AI, analytics and research opportunities.</p></div>
+    <div class="contact-links">
+      <a class="button primary" href="mailto:ifra.moin18@gmail.com" data-social="email">Email me ↗</a>
+      <a class="button" href="https://www.linkedin.com/in/ifra-moin-61b118210/" data-social="linkedin" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="button" href="https://github.com/IfraMoin" data-social="github" target="_blank" rel="noopener">GitHub ↗</a>
+      <button class="button print-button" id="print" type="button">Print profile</button>
+    </div>
+  </section>
+</main>
+<footer class="site-footer wrap"><span>© <span id="year">2027</span> Ifra Moin</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
